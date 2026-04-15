@@ -1,0 +1,45 @@
+:root {
+    --caramelo: #D1705A;
+    --dourado: #E9A16E;
+    --amarelo-pastel: #F1D77A;
+    --amarelo-claro: #FFDC99;
+    --dark-brown: #3d221c;
+}
+
+/* Navbar Custom */
+.navbar.bg-primary { background-color: var(--caramelo) !important; }
+
+/* Botões Custom */
+.btn-primary { 
+    background-color: var(--caramelo) !important; 
+    border-color: var(--caramelo) !important;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover { 
+    background-color: var(--dourado) !important; 
+    border-color: var(--dourado) !important;
+    transform: scale(1.05);
+}
+.btn-outline-primary {
+    color: var(--caramelo) !important;
+    border-color: var(--caramelo) !important;
+}
+.btn-outline-primary:hover {
+    background-color: var(--caramelo) !important;
+    color: white !important;
+}
+
+/* Hero Section Custom */
+.hero-custom {
+    background-color: var(--dourado) !important;
+    border-bottom: 5px solid var(--amarelo-pastel);
+}
+
+/* Footer Custom */
+footer.bg-dark { background-color: var(--dark-brown) !important; }
+.badge.bg-primary { background-color: var(--caramelo) !important; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fffaf0; /* Um tom de branco marfim para suavizar */
+}
